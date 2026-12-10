@@ -13,10 +13,14 @@ Ships React and FastAPI in production.
 
 ### Links
 
-- [Proof of Work](https://piyushxcoder.in/proof-of-work)
-- [Blogs](https://blogs.piyushxcoder.in)
+- [Portfolio](https://piyushxcoder.in)
+- [Projects](https://piyushxcoder.in/projects/)
+- [Blog](https://piyushxcoder.in/blog/)
 - [Videos](https://www.youtube.com/@buildpkg)
-- [LinkedIn](https://linkedin.com/in/piyushxcoder)
+- [LinkedIn](https://www.linkedin.com/in/piyushxcoder/)
+- [X](https://x.com/piyushxcoder)
+
+Latest post: [Building a BitTorrent client in Rust: the benchmark that hid an 8x slowdown](https://piyushxcoder.in/blog/bittorrent-client-in-rust/)
 
 ### Stats
 
