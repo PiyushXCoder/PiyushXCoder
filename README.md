@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/lighthouse-dark.svg">
-  <img alt="A lighthouse on a quiet coast. Piyush Raj: Rust from the socket up. Agents from the prompt down." src="./assets/lighthouse-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coast-dark.svg">
+  <img alt="A lighthouse on a quiet coast. Piyush Raj: Rust from the socket up. Agents from the prompt down." src="./assets/coast-light.svg">
 </picture>
 
 <p align="center">
